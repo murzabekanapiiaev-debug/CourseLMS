@@ -88,28 +88,39 @@ const Aside = styled.aside`
   @media (max-width: 720px) {
     width: 100%;
     flex-direction: row;
-    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 10px 12px;
+    overflow-x: auto;
   }
 `;
 const H2 = styled.h2`
   margin: 0 12px 16px;
   color: #fff;
   width: 100%;
+  @media (max-width: 720px) {
+    width: auto;
+    margin: 0 8px 0 0;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
 `;
 const A = styled(NavLink)`
   color: #ffffffcc;
   text-decoration: none;
   padding: 10px 12px;
   border-radius: 8px;
+  flex-shrink: 0;
+  white-space: nowrap;
   &.active {
     background: #ffffff26;
     color: #fff;
     font-weight: 800;
   }
-`;
-const Main = styled.main`
-  flex: 1;
-  min-width: 0;
+  @media (max-width: 720px) {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
 `;
 const Header = styled.header`
   position: relative;
@@ -119,18 +130,9 @@ const Header = styled.header`
   gap: 12px;
   padding: 14px 24px;
   border-bottom: 1px solid ${(p) => p.theme.border};
-`;
-const Span = styled.span`
-  color: ${(p) => p.theme.muted};
-`;
-const Button = styled.button`
-  cursor: pointer;
-  border: 1px solid ${(p) => p.theme.border};
-  background: ${(p) => p.theme.card};
-  color: ${(p) => p.theme.text};
-  padding: 8px 12px;
-  border-radius: 8px;
-  font: inherit;
+  @media (max-width: 720px) {
+    padding: 10px 12px;
+  }
 `;
 const Nav = styled.nav`
   position: absolute;
@@ -145,20 +147,14 @@ const Nav = styled.nav`
   border: 1px solid ${(p) => p.theme.border};
   border-radius: 12px;
   min-width: 200px;
-`;
-const Label = styled.label`
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-size: 14px;
-`;
-const Select = styled.select`
-  padding: 8px;
-  border-radius: 8px;
-  border: 1px solid ${(p) => p.theme.border};
-  background: ${(p) => p.theme.bg};
-  color: ${(p) => p.theme.text};
+  @media (max-width: 720px) {
+    top: 52px;
+    right: 12px;
+  }
 `;
 const Section = styled.section`
   padding: 24px;
+  @media (max-width: 720px) {
+    padding: 16px 12px;
+  }
 `;
