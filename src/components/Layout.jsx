@@ -122,6 +122,10 @@ const A = styled(NavLink)`
     font-size: 14px;
   }
 `;
+const Main = styled.main`
+  flex: 1;
+  min-width: 0;
+`;
 const Header = styled.header`
   position: relative;
   display: flex;
@@ -157,4 +161,34 @@ const Section = styled.section`
   @media (max-width: 720px) {
     padding: 16px 12px;
   }
+`;
+
+const Span = styled.span`
+  color: ${(p) => p.theme.muted};
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+`;
+const Button = styled.button`
+  cursor: pointer;
+  border: 1px solid ${(p) => p.theme.border};
+  background: ${(p) => p.theme.card};
+  color: ${(p) => p.theme.text};
+  padding: 8px 12px;
+  border-radius: 8px;
+  font: inherit;
+`;
+const Label = styled.label`
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+`;
+const Select = styled.select`
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid ${(p) => p.theme.border};
+  background: ${(p) => p.theme.bg};
+  color: ${(p) => p.theme.text};
 `;
